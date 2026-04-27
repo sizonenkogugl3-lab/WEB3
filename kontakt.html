@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .contact-info {
+            margin: 20px;
+            padding: 15px;
+            background-color: #fff;
+        }
+        
+
+        #phone {
+            font-family: monospace;
+            font-size: 16px;
+        }
+        
+
+        .social-link:hover {
+            color: orange;
+        }
+        
+
+        .phone-line::before {
+            content: "📞 ";
+        }
+
+        .menu {
+            background-color: #333;
+            padding: 10px;
+        }
+         .menu a:hover {
+            color: rgb(3, 216, 13);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <a href="index.html">Главная</a>
+        <a href="house.html">Недвижимость</a>
+        <a href="info.html">О нас</a>
+        <a href="kontakt.html">Контакты</a>
+    </div>
+
+    <h1 style="text-align: center;">Контакты</h1>
+    
+    <div class="contact-info">
+
+        <div id="phone">
+            <span class="phone-line">Телефон</span><br>
+            +375299999999<br>
+            +375298888888
+        </div>
+        
+
+        <div style="margin-top: 15px;">А так же наши соц. сети:</div>
+        
+        <div><a class="social-link" href="https://www.instagram.com/nedvishimost">Instagram: nedvishimost</a></div>
+        <div><a class="social-link" href="https://t.me/nedvishimost">Telegram: nedvishimost</a></div>
+    </div>
+
+</body>
+</html>
